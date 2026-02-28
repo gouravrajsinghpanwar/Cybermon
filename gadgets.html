@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
+    <title>CYBERMON Gadgets</title>
+    <link rel="stylesheet" href="gadgets.css">
+</head>
+
+<body>
+    <!-- backgrounds unchanged -->
+    <div class="cyber-canvas"></div>
+    <div class="scan-flux"></div>
+    <div class="glow-ball"></div>
+    <div class="glow-ball right"></div>
+    <div class="corner-triangle"></div>
+    <div class="corner-triangle br"></div>
+    <div class="glitch-line"></div>
+
+    <div class="core">
+        <div class="orbit-ring"></div>
+        <div class="orbit-ring-inner"></div>
+        <div class="central-png" title="NEO-CORE v3.0"></div>
+
+        <!-- GADGETS -->
+        <div class="gadget g1" data-gadget="malware">
+            <svg viewBox="0 0 24 24" fill="none" stroke="cyan" stroke-width="1.4">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M12 8v8M8 12h8" />
+            </svg>
+            <span>MALWARE</span>
+            <div class="bar-graph">
+                <div class="fill-bar"></div>
+            </div>
+            <div class="led-row">
+                <div class="led"></div>
+                <div class="led"></div>
+                <div class="led"></div>
+            </div>
+        </div>
+        <div class="gadget g2" data-gadget="scam">
+            <svg viewBox="0 0 24 24" fill="none" stroke="cyan" stroke-width="1.4">
+                <rect x="4" y="4" width="16" height="16" rx="3" />
+                <circle cx="12" cy="9" r="1.8" fill="cyan" />
+                <path d="M8 15 L16 15" stroke-width="2.5" />
+            </svg>
+            <span>SCAM GATE</span>
+            <div class="digital-num" id="radarNum">87%</div>
+            <div class="wave"></div>
+        </div>
+        <div class="gadget g3" data-gadget="permission">
+            <svg viewBox="0 0 24 24" fill="none" stroke="cyan" stroke-width="1.5">
+                <path d="M6 12 H18 M12 6 V18" stroke-width="2.2" />
+                <circle cx="12" cy="12" r="8" />
+            </svg>
+            <span>PERMISSION</span>
+            <div class="digital-num" id="driveNum">0110</div>
+            <div class="bar-graph">
+                <div class="fill-bar" style="width:45%;"></div>
+            </div>
+        </div>
+        <div class="gadget g5" data-gadget="wifi">
+            <svg viewBox="0 0 24 24" fill="none" stroke="cyan" stroke-width="1.4">
+                <polygon points="12,4 20,20 4,20" />
+                <circle cx="12" cy="14" r="2" fill="cyan" />
+            </svg>
+            <span>FAKE WIFI</span>
+            <div class="knob"></div>
+            <div class="led-row">
+                <div class="led"></div>
+                <div class="led"></div>
+            </div>
+        </div>
+        <div class="gadget g6" data-gadget="advisor">
+            <svg viewBox="0 0 24 24" fill="none" stroke="cyan" stroke-width="1.5">
+                <path d="M5 12 L9 8 L15 16 L19 12" stroke-width="2.2" />
+                <circle cx="12" cy="12" r="2.5" fill="cyan" />
+            </svg>
+            <span>MONBRAIN</span>
+            <div class="wave"></div>
+            <div class="digital-num" id="aiNum">0x1F</div>
+        </div>
+        <div class="beam-left"></div>
+        <div class="beam-right"></div>
+    </div>
+
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- DETAIL OVERLAY – IMPROVED POPUP -->
+    <div class="detail-overlay" id="detailOverlay">
+        <div class="detail-card" id="detailCard">
+            <div class="detail-header" id="detailHeader">
+                <svg id="detailSvg" viewBox="0 0 24 24" fill="none" stroke="cyan">
+                    <circle cx="12" cy="12" r="10" />
+                </svg>
+                <span id="detailTitle">CYBERMON</span>
+            </div>
+            <div class="detail-specs" id="detailSpecs"></div>
+            <div class="close-detail" id="closeDetail">⛔ CLOSE</div>
+        </div>
+    </div>
+
+    <script src="gadgets.js"></script>
+</body>
+
+</html>

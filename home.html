@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>CyberMon AI </title>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="home.css">
+</head>
+
+<body>
+    <!-- Black Out Overlay (Startup) -->
+    <div class="blackout">
+        <div class="blackout-content">
+            <h1>CYBERMON AI</h1>
+            <div class="loader"></div>
+            <p>INITIALIZING SYSTEM...</p>
+        </div>
+    </div>
+
+    <div class="main">
+        <img src="home.gif" alt="cyber background desktop" class="bg bg-desktop" loading="eager">
+        <img src="home-mobile.gif" alt="cyber background mobile" class="bg bg-mobile" loading="eager">
+
+        <div class="content">
+            <div class="btn-area">
+                <!-- Left button -->
+                <a href="gadgets.html" class="btn left" onclick="return handleLinkClick(event, 'gadgets')">VIEW
+                    GADGETS</a>
+
+                <!-- Right button -->
+                <a href="info.html" class="btn right" onclick="return handleLinkClick(event, 'info')">INFO</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Loading Animation -->
+    <div id="loading" class="loading">
+        <div class="loading-spinner"></div>
+        <div class="loading-text" id="loadingText">LOADING...</div>
+    </div>
+    <script src="home.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,129 @@
+ body {
+            margin: 0;
+            background: #04060a;
+            font-family: Orbitron;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* animated grid background */
+        body::before {
+            content: "";
+            position: fixed;
+            width: 100%;
+            height: 100%;
+            background:
+                linear-gradient(rgba(0, 255, 255, 0.05) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(0, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+            animation: gridmove 15s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes gridmove {
+            from {
+                transform: translateY(0);
+            }
+
+            to {
+                transform: translateY(40px);
+            }
+        }
+
+        /* hero */
+        .hero {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .title {
+            font-size: 70px;
+            text-shadow: 0 0 20px cyan;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from {
+                text-shadow: 0 0 10px cyan;
+            }
+
+            to {
+                text-shadow: 0 0 40px cyan;
+            }
+        }
+
+        /* typing */
+        .typing {
+            border-right: 3px solid cyan;
+            white-space: nowrap;
+            overflow: hidden;
+            width: 0;
+            animation: typing 4s steps(40, end) forwards;
+        }
+
+        @keyframes typing {
+            to {
+                width: 500px;
+            }
+        }
+
+        /* sections */
+        .section {
+            opacity: 0;
+            transform: translateY(80px);
+            transition: 1s;
+            padding: 100px;
+            text-align: center;
+        }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* gadget cards */
+        .card {
+            background: #0d1117;
+            border: 1px solid cyan;
+            padding: 25px;
+            margin: 20px;
+            display: inline-block;
+            width: 220px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(0, 255, 255, 0.3);
+        }
+
+        .card:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 0 40px cyan;
+        }
+
+        /* stats */
+        .stat {
+            font-size: 40px;
+            color: cyan;
+        }
+
+        /* scan line animation */
+        .scan {
+            position: fixed;
+            width: 100%;
+            height: 2px;
+            background: cyan;
+            animation: scanmove 5s linear infinite;
+            opacity: 0.3;
+        }
+
+        @keyframes scanmove {
+            0% {
+                top: 0;
+            }
+
+            100% {
+                top: 100%;
+            }
+        }
